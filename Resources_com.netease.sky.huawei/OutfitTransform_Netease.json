@@ -818,7 +818,8 @@
             "CharSkyKid_Hair_AP09BambooHat_01",
             "CharSkyKid_Hair_Afro",
             "CharSkyKid_Hair_AP06WizardHair_01",
-            "CharSkyKid_Hair_BackLong"
+            "CharSkyKid_Hair_BackLong",
+            "CharSkyKid_Hair_FriendshipDuck"
         ],
         "value_outfit_offset_list": [
             "(-0.2, 0, 0)",
@@ -828,7 +829,8 @@
             "(-0.4, 0, 0)",
             "(0, 0,0.68)",
             "(-0.1, 0.0, 0.58)",
-            "(-0.23, 0.0, 0.0)"
+            "(-0.23, 0.0, 0.0)",
+            "(1.2,0, 0)"
         ]
     },
     {
@@ -921,6 +923,54 @@
         ],
         "value_outfit_offset_list": [
             "(0.0,0.0,-1.0)"
+        ]
+    },
+    {
+        "key_height_range":[],
+        "useLerp":false,
+        "onlyNpc":false,
+        "key_outfit_name":"CharSkyKid_Hair_AP07StrawHat_01",
+        "value_outfit_name_list":[
+            "CharSkyKid_Hair_AP29LongHood"
+        ],
+        "value_outfit_offset_list": [
+            "(0.24,0.4,0.0)"
+        ]
+    },
+    {
+        "key_height_range":[],
+        "useLerp":false,
+        "onlyNpc":false,
+        "key_outfit_name":"CharSkyKid_Horn_SummerHat_01",
+        "value_outfit_name_list":[
+            "CharSkyKid_Hair_AP29LongHood"
+        ],
+        "value_outfit_offset_list": [
+            "(0.24,0.4,0.0)"
+        ]
+    },
+    {
+        "key_height_range":[],
+        "useLerp":false,
+        "onlyNpc":false,
+        "key_outfit_name":"CharSkyKid_Hat_SunlightJelly",
+        "value_outfit_name_list":[
+            "CharSkyKid_Hair_AP29LongHood"
+        ],
+        "value_outfit_offset_list": [
+            "(0.2,0.55,0.0)"
+        ]
+    },
+    {
+        "key_height_range":[],
+        "useLerp":false,
+        "onlyNpc":false,
+        "key_outfit_name":"CharSkyKid_Hat_SunlightJelly",
+        "value_outfit_name_list":[
+            "CharSkyKid_Hair_AP29LongHood"
+        ],
+        "value_outfit_offset_list": [
+            "(0.2,0.55,0.0)"
         ]
     }
 ]

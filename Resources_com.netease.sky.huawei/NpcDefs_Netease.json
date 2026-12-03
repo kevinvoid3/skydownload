@@ -6850,5 +6850,144 @@
         },
         "skeleton": "",
         "spirit": false
+    },
+    {
+        "animPack": "",
+        "animPack2": "",
+        "capeLevel": 0,
+        "ghost": false,
+        "hasRelationshipMenu": true,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "fashion_ceremony_guide",
+        "outfit": {
+            "body": {
+                "id": 1078516708,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "face": {
+                "id": 4037336099,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "feet": {
+                "id": 2166136261,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "hair": {
+                "id": 3956457202,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "hat": {
+                "id": 2166136261,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "height": 0.5,
+            "horn": {
+                "id": 2166136261,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "mask": {
+                "id": 3510033943,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "neck": {
+                "id": 2166136261,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "prop": {
+                "id": 3467243952,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            },
+            "scale": 2.5,
+            "seed": 0,
+            "wing": {
+                "id": 3129769633,
+                "mask": 0,
+                "pat": 0,
+                "tex": 0
+            }
+        },
+        "outfitList": {
+            "body": [
+                "CharSkyKid_Body_ColorTiedJumpsuit"
+            ],
+            "face": [
+                "CharSkyKid_Horn_HeartSunglasses"
+            ],
+            "feet": [],
+            "hair": [
+                "CharSkyKid_Hair_StyleButterflyClip"
+            ],
+            "hat": [],
+            "horn": [],
+            "mask": [
+                "CharSkyKid_Mask_RunwayMakeup"
+            ],
+            "neck": [],
+            "prop": [
+                "CharSkyKid_Prop_AP14Guitar_02"
+            ],
+            "wing": [
+                "CharSkyKid_Wing_AP19Poncho"
+            ]
+        },
+        "skeleton": "",
+        "spirit": false
+    },
+    {
+        "name": "tgc_maximilian",
+        "outfit": {
+            "body": {
+                "id": 3566532901
+            },
+            "face": {
+                "id": 2166136261
+            },
+            "feet": {
+                "id": 2166136261
+            },
+            "hair": {
+                "id": 3176327135
+            },
+            "hat": {
+                "id": 3197147422
+            },
+            "height": 3.0,
+            "horn": {
+                "id": 465529931
+            },
+            "mask": {
+                "id": 2699133379
+            },
+            "neck": {
+                "id": 2166136261
+            },
+            "prop": {
+                "id": 3813772970
+            },
+            "scale": 2.8,
+            "seed": 0,
+            "wing": {
+                "id": 3897923380
+            }
+        }
     }
 ]
