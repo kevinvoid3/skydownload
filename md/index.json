@@ -359,5 +359,47 @@
         "changed": 2
       }
     }
+  },
+  {
+    "package": "com.netease.sky.huawei",
+    "version": "0.17.0",
+    "oldVersion": "0.16.9",
+    "apkSha256": "6cc8eb2a02144cf6caacb94216728b437cb0f2368d77d9f000d14254c4b8f098",
+    "generatedAt": "2026-12-11 03:20:25",
+    "md": "2026-12-11_03-20-25_netease.md",
+    "archive": [
+      "archive_com.netease.sky.huawei/Resources/Resources_2026-12-11/",
+      "archive_com.netease.sky.huawei/Scripts/Scripts_2026-12-11/",
+      "archive_com.netease.sky.huawei/Strings/Strings_2026-12-11/"
+    ],
+    "changes": {
+      "strings": {
+        "zh-CN": {
+          "added": 0,
+          "removed": 12846,
+          "changed": 0
+        },
+        "zh-TW": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        },
+        "default": {
+          "added": 0,
+          "removed": 140,
+          "changed": 10850
+        }
+      },
+      "Resources": {
+        "added": 0,
+        "removed": 0,
+        "changed": 2
+      },
+      "Scripts": {
+        "added": 0,
+        "removed": 0,
+        "changed": 0
+      }
+    }
   }
 ]

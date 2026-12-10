@@ -6953,7 +6953,18 @@
         "spirit": false
     },
     {
+        "16_personality": "INFP",
+        "capeLevel": 4,
+        "custom_action": {
+            "dialog": "catchphrase_tgc_maximilian",
+            "emote": "crabwalk"
+        },
+        "ghost": false,
+        "hasRelationshipMenu": false,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
         "name": "tgc_maximilian",
+        "npc_pool": "TGCOfficeStaff",
         "outfit": {
             "body": {
                 "id": 3566532901
@@ -6988,6 +6999,7 @@
             "wing": {
                 "id": 3897923380
             }
-        }
+        },
+        "spirit": true
     }
 ]

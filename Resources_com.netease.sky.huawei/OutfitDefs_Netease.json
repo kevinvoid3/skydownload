@@ -10036,5 +10036,9 @@
         "name": "CharSkyKid_Wing_AP31Wheat",
         "shader": "AvatarChamAlphaTest",
         "spiritShader": "SpiritBodyAlphaTest"
+    },
+    {
+        "mesh": "Horn_FortuneGlasses",
+        "name": "CharSkyKid_Horn_FortuneGlasses"
     }
 ]
