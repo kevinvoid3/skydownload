@@ -332,20 +332,15 @@
     ],
     "changes": {
       "strings": {
-        "zh-CN": {
-          "added": 12846,
+        "zh-CN+default": {
+          "added": 249,
           "removed": 0,
-          "changed": 0
+          "changed": 40
         },
         "zh-TW": {
           "added": 0,
           "removed": 0,
           "changed": 0
-        },
-        "default": {
-          "added": 249,
-          "removed": 0,
-          "changed": 10764
         }
       },
       "Resources": {
@@ -374,20 +369,15 @@
     ],
     "changes": {
       "strings": {
-        "zh-CN": {
+        "zh-CN+default": {
           "added": 0,
-          "removed": 12846,
+          "removed": 140,
           "changed": 0
         },
         "zh-TW": {
           "added": 0,
           "removed": 0,
           "changed": 0
-        },
-        "default": {
-          "added": 0,
-          "removed": 140,
-          "changed": 10850
         }
       },
       "Resources": {

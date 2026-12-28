@@ -123,6 +123,40 @@ def archive_into(parent, base, writer):
         n += 1
 
 
+# 國服的中文大多放在 default、zh-CN 只有少量系統字串，但偶爾會整批換位置
+# （0.16.9：中文搬到 zh-CN、default 變英文，0.17.0 又搬回來）。逐語系比對會把搬家
+# 當成上萬筆改動，所以國服改比「中文玩家實際看到的字串」：zh-CN 優先，沒有才退回 default。
+# 國際服的 default 是英文原文，兩個語系的改動都有意義，不合併。
+MERGE_ZH_PACKAGES = {"com.netease.sky.huawei"}
+MERGED_ZH = "zh-CN+default"
+
+
+def effective_zh(by_loc):
+    return {**by_loc.get("default", {}), **by_loc.get("zh-CN", {})}
+
+
+def _churn(r):
+    return len(r["added"]) + len(r["removed"]) + len(r["changed"])
+
+
+def compare_strings(old, new, locales, package, notes):
+    """逐語系比對；國服把 zh-CN 與 default 合併成一項。偵測到語系搬家時寫進 notes。"""
+    per_loc = diff.diff_strings(old, new, locales)
+    # 任一邊缺 default（例如只指定單一語系比對）就無法合併，維持逐語系
+    if package not in MERGE_ZH_PACKAGES or not all(
+            "default" in s and "zh-CN" in s for s in (old, new)):
+        return per_loc
+    merged = diff.diff_strings({MERGED_ZH: effective_zh(old)}, {MERGED_ZH: effective_zh(new)})
+    raw = _churn(per_loc["zh-CN"]) + _churn(per_loc["default"])
+    if raw >= 1000 and raw >= 10 * _churn(merged[MERGED_ZH]):
+        notes.append("⚠️ 語系搬家：逐語系比對有 %d 筆差異，合併後只有 %d 筆（zh-CN %d → %d 條，default %d → %d 條）。"
+                     % (raw, _churn(merged[MERGED_ZH]),
+                        per_loc["zh-CN"]["countOld"], per_loc["zh-CN"]["countNew"],
+                        per_loc["default"]["countOld"], per_loc["default"]["countNew"]))
+    merged.update((k, v) for k, v in per_loc.items() if k not in ("zh-CN", "default"))
+    return merged
+
+
 def summary_counts(result):
     s = result.get("strings") or {}
     out = {"strings": {loc: {"added": len(r["added"]), "removed": len(r["removed"]),
@@ -318,7 +352,8 @@ def cmd_run(a):
         if not old_strings:
             meta["notes"].append("repo 內還沒有 strings/，本次建立基準，未比對字串。")
         else:
-            result["strings"] = diff.diff_strings(old_strings, new_strings, diff_locales)
+            result["strings"] = compare_strings(old_strings, new_strings, diff_locales,
+                                                a.package_name, meta["notes"])
     result["trees"] = []
     for name, d, _, _ in trees:
         if name not in new_trees:
@@ -393,7 +428,8 @@ def cmd_diff(a):
     if a.old_strings or a.new_strings:
         old_s = load_strings_source(a.old_strings, locales)
         new_s = load_strings_source(a.new_strings, locales)
-        result["strings"] = diff.diff_strings(old_s, new_s, locales)
+        result["strings"] = compare_strings(old_s, new_s, locales, a.package_name,
+                                            result["meta"]["notes"])
     result["trees"] = []
     for name, old_src, new_src, pre, exts in (
             ("Resources", a.old_resources, a.new_resources, a.resources_prefix, resources.DEFAULT_EXTS),
