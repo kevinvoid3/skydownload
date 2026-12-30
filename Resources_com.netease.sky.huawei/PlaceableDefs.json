@@ -21286,5 +21286,99 @@
         "volume": 25,
         "volume_type": "XL(Table)",
         "yOffset": 0.0
+    },
+    {
+        "allow_roll": true,
+        "attribTex": "Attrib_General",
+        "audio_material": 27,
+        "category": "Bathing",
+        "code_type_name": "MooncakePlate",
+        "diffuse1Tex": "White",
+        "diffuse1_scale": 1.0,
+        "diffuse2Tex": "CharRampS11",
+        "forward_offset": 2.0,
+        "hang_offset": 0.0,
+        "has_collision": true,
+        "max_place_distance": 15.0,
+        "mesh": "Prop_MooncakePlate",
+        "name": "PersonalityCakePlate",
+        "normal_scale": 1.0,
+        "on_tap_play_anim_params": {
+            "anim": "empty",
+            "radius": 0.75
+        },
+        "outfit_name": "CharSkyKid_Prop_PersonalityCakePlate",
+        "place_audio_type": "StoneHeavy",
+        "recordable": true,
+        "scale": [
+            0.1
+        ],
+        "shader": "MeshPlaceableProp",
+        "shadow_scale": 1.0,
+        "shared_space_default_count": 1,
+        "shared_space_placement_count": 2,
+        "surface_offset": 0.0,
+        "volume": 15,
+        "volume_type": "L(Bed)",
+        "yOffset": 0.0
+    },
+    {
+        "allow_roll": true,
+        "attribTex": "Attrib_General",
+        "attribute_override_amount": 0.0,
+        "audio_material": 52,
+        "category": "Tables",
+        "code_type_name": "PersonalityTable",
+        "diffuse1Tex": "White",
+        "diffuse1_scale": 1.0,
+        "diffuse2Tex": "CharRampS13",
+        "emission_scale": 0.0,
+        "forward_offset": 2.0,
+        "hang_offset": 0.0,
+        "has_collision": true,
+        "marker_params": [
+            {
+                "offset": "(14.0, 5.0, -6.0)",
+                "rotation": "(45,0,0)",
+                "scale": "(1.0,1.0,1.0)"
+            },
+            {
+                "offset": "(7.3, 5.3, 0.4)",
+                "rotation": "(40,0,0)",
+                "scale": "(1.0,1.0,1.0)"
+            },
+            {
+                "offset": "(-6.8, 5, -0.181)",
+                "rotation": "(-45,0,0)",
+                "scale": "(1.0,1.0,1.0)"
+            },
+            {
+                "offset": "(-12.02, 5, -6.14)",
+                "rotation": "(-45,0,0)",
+                "scale": "(1.0,1.0,1.0)"
+            }
+        ],
+        "max_place_distance": 15.0,
+        "mesh": "Prop_PersonalitySofa",
+        "name": "PersonalitySofa",
+        "normal_scale": 1.0,
+        "on_tap_play_anim_params": {
+            "anim": "GoSit2",
+            "chat_enabled": true
+        },
+        "outfit_name": "CharSkyKid_Prop_PersonalitySofa",
+        "place_audio_type": "ClothHeavy",
+        "recordable": true,
+        "scale": [
+            0.065
+        ],
+        "shader": "MeshSlNoShadowsWindCloth",
+        "shadow_scale": 1.0,
+        "shared_space_default_count": 1,
+        "shared_space_placement_count": 8,
+        "surface_offset": 0.0,
+        "volume": 30,
+        "volume_type": "XL(Table)",
+        "yOffset": 0.0
     }
 ]

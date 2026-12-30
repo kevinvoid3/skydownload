@@ -219,7 +219,7 @@
 "uni_gm_save_image_sure" = "ยืนยัน";
 "uni_gm_save_image_tittle" = "จะบันทึกภาพไปยังอุปกรณ์ของคุณหรือไม่";
 "uni_gm_storage_permission_tip" = "โปรดอนุมัติสิทธิ์ในการบันทึกที่การตั้งค่าแอป";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "กำลังโหลด...";
 "uni_wv_loading_error" = "ข้อผิดพลาดทางเครือข่าย กรุณาลองใหม่อีกครั้งในภายหลัง";
 "uni_wv_save_image_cancel" = "ยกเลิก";
 "uni_wv_save_image_fail_tip" = "บันทึกล้มเหลว";

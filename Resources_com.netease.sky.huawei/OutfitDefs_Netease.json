@@ -10040,5 +10040,9 @@
     {
         "mesh": "Horn_FortuneGlasses",
         "name": "CharSkyKid_Horn_FortuneGlasses"
+    },
+    {
+        "name": "CharSkyKid_Horn_FlameSunglasses",
+        "shader": "Avatar"
     }
 ]

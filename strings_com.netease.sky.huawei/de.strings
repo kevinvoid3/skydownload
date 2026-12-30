@@ -219,7 +219,7 @@
 "uni_gm_save_image_sure" = "Bestätigen";
 "uni_gm_save_image_tittle" = "Das Bild auf Ihrem Gerät speichern?";
 "uni_gm_storage_permission_tip" = "Bitte aktivieren Sie den Speicherzugriff in Ihren App-Berechtigungseinstellungen.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Wird geladen...";
 "uni_wv_loading_error" = "Netzwerkfehler, bitte versuchen Sie es später erneut";
 "uni_wv_save_image_cancel" = "Подтвердить";
 "uni_wv_save_image_fail_tip" = "Не выполнено!";

@@ -223,7 +223,7 @@
 "uni_gm_save_image_sure" = "확인";
 "uni_gm_save_image_tittle" = "이미지를 기기에 저장하시겠습니까?";
 "uni_gm_storage_permission_tip" = "앱 설정에서 저장공간 접근 권한을 허용하세요.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "불러오는 중...";
 "uni_wv_loading_error" = "접속 오류, 잠시 후 다시 시도해 주세요";
 "uni_wv_save_image_cancel" = "취소";
 "uni_wv_save_image_fail_tip" = "저장 실패";

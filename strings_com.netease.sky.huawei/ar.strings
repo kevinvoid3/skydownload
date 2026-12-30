@@ -213,7 +213,7 @@
 "uni_gm_save_image_sure" = "تأكيد";
 "uni_gm_save_image_tittle" = "هل تريد حفظ الصورة على جهازك؟";
 "uni_gm_storage_permission_tip" = "الرجاء تمكين الوصول إلى التخزين في إعدادات أذونات التطبيقات لديك.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "جارٍ التحميل...";
 "uni_wv_loading_error" = "خطأ في الشبكة، يرجى إعادة المحاولة لاحقًا";
 "uni_wv_save_image_cancel" = "إلغاء";
 "uni_wv_save_image_fail_tip" = "فشل!";

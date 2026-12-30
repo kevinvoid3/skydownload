@@ -205,7 +205,7 @@
 "uni_gm_save_image_sure" = "Conferma";
 "uni_gm_save_image_tittle" = "Salvare l’immagine nel dispositivo?";
 "uni_gm_storage_permission_tip" = "Attiva l’accesso allo spazio di archiviazione nelle impostazioni dei permessi dell’app.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Caricamento...";
 "uni_wv_loading_error" = "Errore di rete, riprova più tardi";
 "uni_wv_save_image_cancel" = "Annulla";
 "uni_wv_save_image_fail_tip" = "Errore!";

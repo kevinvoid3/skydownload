@@ -219,7 +219,7 @@
 "uni_gm_save_image_sure" = "Đồng ý";
 "uni_gm_save_image_tittle" = "Lưu hình ảnh vào thiết bị?";
 "uni_gm_storage_permission_tip" = "Hãy bật quyền truy cập Bộ Nhớ trong phần Cài Đặt Quyền Cho Ứng Dụng.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Đang tải...";
 "uni_wv_loading_error" = "Lỗi Mạng, Vui lòng thử lại sau";
 "uni_wv_save_image_cancel" = "Hủy";
 "uni_wv_save_image_fail_tip" = "Không thành công!";

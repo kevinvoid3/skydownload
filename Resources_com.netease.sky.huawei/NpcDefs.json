@@ -16526,7 +16526,7 @@
         "spirit": false
     },
     {
-        "16_personality": "ENTP",
+        "16_personality": "ISFP",
         "capeLevel": 0,
         "ghost": false,
         "hasRelationshipMenu": true,
@@ -29914,5 +29914,320 @@
         },
         "spirit": true,
         "trust_personality": "sleepy"
+    },
+    {
+        "16_personality": "ENFJ",
+        "capeLevel": 4,
+        "ghost": false,
+        "hasRelationshipMenu": false,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_brigittab_personality",
+        "outfit": {
+            "body": {
+                "id": 3262838982
+            },
+            "face": {
+                "id": 895433144
+            },
+            "feet": {
+                "id": 2446385866
+            },
+            "hair": {
+                "id": 2784461785
+            },
+            "hat": {
+                "id": 823793333
+            },
+            "height": -3.0,
+            "horn": {
+                "id": 2166136261
+            },
+            "mask": {
+                "id": 3663390882
+            },
+            "neck": {
+                "id": 2165084960
+            },
+            "prop": {
+                "id": 2166136261
+            },
+            "scale": 1.0,
+            "seed": 0,
+            "wing": {
+                "id": 928886892
+            }
+        },
+        "spirit": true
+    },
+    {
+        "16_personality": "INFJ",
+        "capeLevel": 4,
+        "ghost": false,
+        "hasRelationshipMenu": false,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_jenniek_personality",
+        "outfit": {
+            "body": {
+                "id": 2037585691
+            },
+            "face": {
+                "id": 2166136261
+            },
+            "feet": {
+                "id": 3414313367
+            },
+            "hair": {
+                "id": 1747536341
+            },
+            "hat": {
+                "id": 3096008923
+            },
+            "height": 1.5,
+            "horn": {
+                "id": 2166136261
+            },
+            "mask": {
+                "id": 3332990455
+            },
+            "neck": {
+                "id": 3617670832
+            },
+            "prop": {
+                "id": 2166136261
+            },
+            "scale": 2.5,
+            "seed": 0,
+            "wing": {
+                "id": 2731242012
+            }
+        },
+        "spirit": true
+    },
+    {
+        "16_personality": "ISTJ",
+        "capeLevel": 4,
+        "ghost": false,
+        "hasRelationshipMenu": false,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_jianbangx_personality",
+        "outfit": {
+            "body": {
+                "id": 3876903238
+            },
+            "face": {
+                "id": 3746116036
+            },
+            "feet": {
+                "id": 1616682074
+            },
+            "hair": {
+                "id": 862984657
+            },
+            "hat": {
+                "id": 2166136261
+            },
+            "height": 0.64,
+            "horn": {
+                "id": 2166136261
+            },
+            "mask": {
+                "id": 1900956891
+            },
+            "neck": {
+                "id": 4240231847
+            },
+            "prop": {
+                "id": 3314486409
+            },
+            "scale": 2.6,
+            "seed": 0,
+            "wing": {
+                "id": 4204389920
+            }
+        },
+        "spirit": true
+    },
+    {
+        "16_personality": "ISTP",
+        "capeLevel": 0,
+        "ghost": false,
+        "hasRelationshipMenu": true,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_morgan_personality",
+        "outfit": {
+            "body": {
+                "id": 1212774255
+            },
+            "face": {
+                "id": 2166136261
+            },
+            "feet": {
+                "id": 2166136261
+            },
+            "hair": {
+                "id": 2708364799
+            },
+            "hat": {
+                "id": 1805793899
+            },
+            "height": 1.0,
+            "horn": {
+                "id": 2166136261
+            },
+            "mask": {
+                "id": 318648989
+            },
+            "neck": {
+                "id": 2166136261
+            },
+            "prop": {
+                "id": 2671000446
+            },
+            "scale": 2.6,
+            "seed": 0,
+            "wing": {
+                "id": 1783289476
+            }
+        },
+        "spirit": true
+    },
+    {
+        "16_personality": "ENTJ",
+        "capeLevel": 4,
+        "ghost": false,
+        "hasRelationshipMenu": false,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_patrickp_personality",
+        "outfit": {
+            "body": {
+                "id": 1394323104
+            },
+            "face": {
+                "id": 2166136261
+            },
+            "feet": {
+                "id": 2166136261
+            },
+            "hair": {
+                "id": 3846767637
+            },
+            "hat": {
+                "id": 2166136261
+            },
+            "height": 1.88,
+            "horn": {
+                "id": 1393619724
+            },
+            "mask": {
+                "id": 735865212
+            },
+            "neck": {
+                "id": 2166136261
+            },
+            "prop": {
+                "id": 334772634
+            },
+            "scale": 2.7,
+            "seed": 0,
+            "wing": {
+                "id": 3466800656
+            }
+        },
+        "spirit": true
+    },
+    {
+        "16_personality": "INTJ",
+        "capeLevel": 4,
+        "ghost": false,
+        "hasRelationshipMenu": false,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_tinal_personality",
+        "outfit": {
+            "body": {
+                "id": 1796000040
+            },
+            "face": {
+                "id": 2166136261
+            },
+            "feet": {
+                "id": 2166136261
+            },
+            "hair": {
+                "id": 310226317
+            },
+            "hat": {
+                "id": 2166136261
+            },
+            "height": -2.64,
+            "horn": {
+                "id": 2166136261
+            },
+            "mask": {
+                "id": 2954671753
+            },
+            "neck": {
+                "id": 2166136261
+            },
+            "prop": {
+                "id": 349632547
+            },
+            "scale": 2.4,
+            "seed": 0,
+            "wing": {
+                "id": 769730861
+            }
+        },
+        "spirit": true
+    },
+    {
+        "16_personality": "ISFP",
+        "capeLevel": 0,
+        "ghost": false,
+        "hasRelationshipMenu": true,
+        "headCenterOffset": -0.04,
+        "headRadius": 0.16,
+        "name": "tgc_yoshi_personality",
+        "outfit": {
+            "body": {
+                "id": 2423233585
+            },
+            "face": {
+                "id": 1312732709
+            },
+            "feet": {
+                "id": 2166136261
+            },
+            "hair": {
+                "id": 563247171
+            },
+            "hat": {
+                "id": 2166136261
+            },
+            "height": 0.64,
+            "horn": {
+                "id": 2166136261
+            },
+            "mask": {
+                "id": 3476360592
+            },
+            "neck": {
+                "id": 1962184054
+            },
+            "prop": {
+                "id": 3779226149
+            },
+            "scale": 2.6,
+            "seed": 0,
+            "wing": {
+                "id": 4290017146
+            }
+        },
+        "spirit": true
     }
 ]

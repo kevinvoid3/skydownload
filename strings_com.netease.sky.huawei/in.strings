@@ -219,7 +219,7 @@
 "uni_gm_save_image_sure" = "Konfirmasi";
 "uni_gm_save_image_tittle" = "Simpan gambar ke perangkat Anda?";
 "uni_gm_storage_permission_tip" = "Harap aktifkan akses Penyimpanan di Pengaturan Izin Aplikasi Anda.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Memuat...";
 "uni_wv_loading_error" = "Kesalahan Jaringan, Silakan coba lagi nanti";
 "uni_wv_save_image_cancel" = "Batalkan";
 "uni_wv_save_image_fail_tip" = "Gagal!";

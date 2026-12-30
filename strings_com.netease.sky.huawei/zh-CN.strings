@@ -225,6 +225,11 @@
 "unisdk_protocol_reject_confirm_ok" = "确认";
 "unisdk_protocol_retry" = "重试";
 "unisdk_protocol_title" = "用户协议";
+"unisdk_scr_permission_deny" = "读取存储文件的权限被拒绝授予，游戏内截屏监测功能将无法使用";
+"unisdk_scr_permission_deny_dialog_pos_btn" = "前往设置";
+"unisdk_scr_permission_deny_more" = "读取存储文件的权限被拒绝授予，游戏内截屏监测功能将无法使用。您可前往设置界面开启权限。";
+"unisdk_scr_permission_message" = "由于需要监测游戏内的截屏动作，需要申请读取存储文件的权限";
+"unisdk_scr_permission_tips" = "由于需要监测游戏内的截屏动作，需要申请读取存储文件的权限";
 "upsdk_app_download_info_new" = "安装";
 "upsdk_app_download_installing" = "正在下载 %s";
 "upsdk_app_size" = "大小";

@@ -223,7 +223,7 @@
 "uni_gm_save_image_sure" = "Onayla";
 "uni_gm_save_image_tittle" = "Resmi cihazınıza kaydedin?";
 "uni_gm_storage_permission_tip" = "Lütfen Uygulama İzinleri Ayarlarınızda Depo erişimini etkinleştirin.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Yükleniyor...";
 "uni_wv_loading_error" = "Ağ Hatası, Lütfen daha sonra tekrar deneyin";
 "uni_wv_save_image_cancel" = "İptal Et";
 "uni_wv_save_image_fail_tip" = "Başarısız!";

@@ -205,6 +205,11 @@
 "unisdk_protocol_reject_confirm_ok" = "確認";
 "unisdk_protocol_retry" = "重試";
 "unisdk_protocol_title" = "用戶協議";
+"unisdk_scr_permission_deny" = "讀取存儲文件的權限被拒絕授予，遊戲內截屏監測功能將無法使用";
+"unisdk_scr_permission_deny_dialog_pos_btn" = "前往設置";
+"unisdk_scr_permission_deny_more" = "讀取存儲文件的權限被拒絕授予，遊戲內截屏監測功能將無法使用。您可前往設置界面開啟權限。";
+"unisdk_scr_permission_message" = "由於需要監測遊戲內的截屏動作，需要申請讀取存儲文件的權限";
+"unisdk_scr_permission_tips" = "由於需要監測遊戲內的截屏動作，需要申請讀取存儲文件的權限";
 "upsdk_app_download_info_new" = "安裝";
 "upsdk_app_download_installing" = "「%s」下載中";
 "upsdk_app_size" = "大小";

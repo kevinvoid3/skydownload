@@ -263,5 +263,131 @@
         "tags": [
             "leaderboard"
         ]
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_1",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_10",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_11",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_12",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_13",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_14",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_2",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_3",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_4",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_5",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_6",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_7",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_8",
+        "quest_event": "",
+        "tags": []
+    },
+    {
+        "auto_collect_first": false,
+        "auto_collect_subsequent": false,
+        "complete_banner_message": "none",
+        "group": "",
+        "id": "personality_2027_fun_qa_9",
+        "quest_event": "",
+        "tags": []
     }
 ]

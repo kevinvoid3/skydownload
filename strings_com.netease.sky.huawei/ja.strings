@@ -223,7 +223,7 @@
 "uni_gm_save_image_sure" = "はい";
 "uni_gm_save_image_tittle" = "このデバイスに画像を保存しますか？";
 "uni_gm_storage_permission_tip" = "設定で本体への保存権限を許可してください";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "読み込み中...";
 "uni_wv_loading_error" = "ネットワークエラーが発生しました。後ほど再度お試しください";
 "uni_wv_save_image_cancel" = "いいえ";
 "uni_wv_save_image_fail_tip" = "画像を保存できませんでした";

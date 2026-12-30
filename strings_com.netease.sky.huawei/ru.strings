@@ -219,7 +219,7 @@
 "uni_gm_save_image_sure" = "Подтвердить";
 "uni_gm_save_image_tittle" = "Сохранить изображение в устройстве?";
 "uni_gm_storage_permission_tip" = "Включите доступ к хранилищу в настройках разрешений для приложений.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Загрузка...";
 "uni_wv_loading_error" = "Сетевая ошибка, пожалуйста, повторите попытку позже";
 "uni_wv_save_image_cancel" = "Отмена";
 "uni_wv_save_image_fail_tip" = "Не выполнено!";

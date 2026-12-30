@@ -200,7 +200,7 @@
 "uni_gm_save_image_sure" = "Sahkan";
 "uni_gm_save_image_tittle" = "Simpan imej pada peranti anda?";
 "uni_gm_storage_permission_tip" = "Sila dayakan akses Storan dalam Tetapan Kebenaran Apl anda.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Memuatkan...";
 "uni_wv_loading_error" = "Ralat Rangkaian, Sila cuba sebentar lagi";
 "uni_wv_save_image_cancel" = "Batal";
 "uni_wv_save_image_fail_tip" = "Gagal!";

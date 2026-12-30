@@ -219,7 +219,7 @@
 "uni_gm_save_image_sure" = "Confirmer";
 "uni_gm_save_image_tittle" = "Sauvegarder l’image sur votre appareil ?";
 "uni_gm_storage_permission_tip" = "Veuillez autoriser l'accès au Stockage dans vos Paramètres de permission des applications.";
-"uni_wv_loading" = "loading...";
+"uni_wv_loading" = "Chargement...";
 "uni_wv_loading_error" = "Erreur réseau, veuillez réessayer plus tard";
 "uni_wv_save_image_cancel" = "Annuler";
 "uni_wv_save_image_fail_tip" = "Échec !";

@@ -312,12 +312,12 @@
     {
         "key": "iap_icon_SPASSR",
         "season": "default",
-        "template_value": "{{pass_promo_2}}"
+        "template_value": "{{pass_promo}}"
     },
     {
         "key": "iap_icon_SPASSB",
         "season": "default",
-        "template_value": "{{pass_promo_2}}"
+        "template_value": "{{pass_promo}}"
     },
     {
         "key": "iap_icon_SPASSQR",
@@ -327,7 +327,7 @@
     {
         "key": "iap_icon_SPASSP3",
         "season": "default",
-        "template_value": "{{pass_promo_3}}"
+        "template_value": "{{pass_promo}}"
     },
     {
         "key": "iap_icon_SPASSQP3",
