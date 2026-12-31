@@ -197,24 +197,6 @@
             "checkedAt": "2026-12-30 19:38:00"
         },
         {
-            "timestamp": "2026-11-28 20:44:55",
-            "version": "16.9.2.300",
-            "downUrl": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/f0/f0dc0244df9f4f3eacbb82af68f03547/com.huawei.appmarket.2611251803.apk?maple=0&trackId=0&distOpEntity=HWSW",
-            "size": 60326701,
-            "sha256": "7facd7f1ee84d669a20d454d72d2e706d1e52f4222913e2895e90ee0eb0dd01e",
-            "alive": true,
-            "checkedAt": "2026-12-30 19:38:00"
-        },
-        {
-            "timestamp": "2026-12-02 06:18:39",
-            "version": "16.9.2.300",
-            "downUrl": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/03/030c2272280541a599061c72da4ffc60/com.huawei.appmarket.2611111620.apk?maple=0&trackId=0&distOpEntity=HWSW",
-            "size": 60326701,
-            "sha256": "7facd7f1ee84d669a20d454d72d2e706d1e52f4222913e2895e90ee0eb0dd01e",
-            "alive": true,
-            "checkedAt": "2026-12-30 19:38:01"
-        },
-        {
             "timestamp": "2026-12-03 11:29:47",
             "version": "16.10.1.300",
             "downUrl": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/3b/3b0d857fca5b493990c32a17ac2965e4/com.huawei.appmarket.2611302149.apk?maple=0&trackId=0&distOpEntity=HWSW",
@@ -222,15 +204,6 @@
             "sha256": "edbd8a68d9e7cf919ae9ed796f1ce28a9d6a8f60be1087a1027df793c2e2c9bf",
             "alive": true,
             "checkedAt": "2026-12-30 19:38:02"
-        },
-        {
-            "timestamp": "2026-12-26 18:50:18",
-            "version": "16.10.1.300",
-            "downUrl": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/3d/3dfdc089088a4659bec541f6be0d0edd/com.huawei.appmarket.2612211739.apk?maple=0&trackId=0&distOpEntity=HWSW",
-            "size": 60375853,
-            "sha256": "edbd8a68d9e7cf919ae9ed796f1ce28a9d6a8f60be1087a1027df793c2e2c9bf",
-            "alive": true,
-            "checkedAt": "2026-12-30 19:38:03"
         }
     ],
     "com.huawei.hwid": [
@@ -251,15 +224,6 @@
             "sha256": "405e927894ade6b9edf3e964c613faf846b6499a05e5c8fe212452ef31678147",
             "alive": true,
             "checkedAt": "2026-12-30 19:38:06"
-        },
-        {
-            "timestamp": "2026-11-30 22:57:23",
-            "version": "6.16.4.377",
-            "downUrl": "https://appdlc-dra.hispace.dbankcloud.com/dl/appdl/application/apk/ae/aec8f54baafa47c6b20c98da57a80176/com.huawei.hwid.2611301207.apk?maple=0&trackId=0&distOpEntity=HKS",
-            "size": 52576423,
-            "sha256": "405e927894ade6b9edf3e964c613faf846b6499a05e5c8fe212452ef31678147",
-            "alive": true,
-            "checkedAt": "2026-12-30 19:38:07"
         }
     ]
 }
